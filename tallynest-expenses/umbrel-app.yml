@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: finance
 name: Spese di Casa
-version: "0.19.0"
+version: "0.19.1"
 tagline: Le spese di famiglia, registrate dal telefono in pochi secondi
 icon: https://raw.githubusercontent.com/febio25/home-expenses/main/app/static/icons/icon-512.png
 description: >-
@@ -17,7 +17,7 @@ description: >-
   Spese di Casa registra le spese di famiglia dal telefono: importo, esercente con suggerimenti, categoria (a icone, quattro per riga) e Salva. Data, chi ha pagato e metodo di pagamento hanno valori predefiniti e si cambiano con un tocco.
 
 
-  - Movimenti con il calendario del mese (il totale di ogni giorno) e la lente per la lista, la ricerca in tutti i mesi e i filtri per categoria, chi ha pagato, metodo, periodo ed etichetta (#parola nella nota); le spese già note (domiciliazioni, bollette) si inseriscono in anticipo, fino a 12 mesi, con l'etichetta «Prevista»
+  - Movimenti con il calendario del mese (il totale di ogni giorno e il + per una spesa nel giorno scelto) e la lente per la lista, la ricerca in tutti i mesi e i filtri per categoria, chi ha pagato, metodo, periodo ed etichetta (#parola nella nota); le spese già note (domiciliazioni, bollette) si inseriscono in anticipo, fino a 12 mesi, con l'etichetta «Prevista»
 
   - Il mese delle spese come uno scontrino, giorno per giorno con il subtotale; le entrate impaginate come una busta paga (stipendi, buoni pasto, vendite, rimborsi, regali), con la differenza tra entrate e spese
 
@@ -38,7 +38,7 @@ description: >-
 
   Nessuna chiamata esterna: niente CDN, font remoti o telemetria.
 releaseNotes: >-
-  Ribasso a scalini per gli articoli Vinted. Se un articolo resta invenduto, l'app propone di abbassarne il prezzo un gradino alla volta (piano base: 10% ogni 14 giorni dalla pubblicazione), arrotondato al mezzo euro e mai sotto il minimo; il prezzo non cambia mai da solo. Ogni articolo può avere un piano suo, proposto da Claude nella risposta dell'annuncio o scritto a mano. In cima alla lista Vinted compare «N articoli da ribassare»; nella scheda «Ribassa a X €», «Salta» o «Altro prezzo», e al minimo da un giro «Rivaluta con Claude», «Ritira» o «Lascia così». Il database passa allo schema 11 (prima l'app ne salva una copia); la 0.18.1 funziona anche sul database nuovo. Aggiornare la skill «annunci-vinted» su claude.ai.
+  Ritocchi a Movimenti. Sul calendario delle spese, accanto alle icone del calendario e della lente, il + apre Nuova spesa con la data del giorno scelto. Nelle Entrate la barra di ricerca non è più sempre aperta: c'è la riga con il totale del mese e la lente, come per le spese. Le caselle del calendario sono più basse, più vicine a un quadrato. Il database non cambia (schema 11).
 
 developer: febio25
 website: https://github.com/febio25/home-expenses
