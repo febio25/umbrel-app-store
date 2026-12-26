@@ -1,0 +1,41 @@
+manifestVersion: 1
+id: tallynest-pannello
+storage:
+  dataRoot: data
+category: automation
+name: Casa Pannello
+version: "0.1.1"
+tagline: Il cruscotto della cucina per un vecchio iPad
+icon: https://raw.githubusercontent.com/febio25/umbrel-app-store/main/tallynest-pannello/icon.png
+description: >-
+  **Accesso:** l'app non ha un login e quello di Umbrel è disattivato, perché un iPad con iOS 9 non riesce ad aprirlo. Chi si collega alla rete di casa può leggere e modificare i dati. Non aprire la porta sul router e non usare Tailscale Funnel.
+
+
+  Compiti di oggi, settimana, lista della spesa, meteo, timer con suono e radio su un iPad appeso in cucina. Dal telefono si aggiunge la spesa e si gestisce tutto il resto.
+
+
+  - iPad: apri `http://` seguito dall'indirizzo IP dell'Umbrel, `:8396/pannello`
+
+  - Telefono, lista della spesa: `/telefono`
+
+  - Telefono, gestione: `/gestione`
+
+
+  Il meteo arriva da Open-Meteo solo se scegli una città. La radio si collega alle emittenti solo quando la accendi.
+releaseNotes: ""
+
+developer: febio25
+website: https://github.com/febio25/umbrel-app-store
+dependencies: []
+repo: https://github.com/febio25/umbrel-app-store
+support: https://github.com/febio25/umbrel-app-store/issues
+
+port: 8396
+gallery: []
+path: "/pannello"
+
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: febio25
+submission: https://github.com/febio25/umbrel-app-store

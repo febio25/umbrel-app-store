@@ -6,6 +6,7 @@ Community App Store per umbrelOS, creato a partire dal template ufficiale
 | App | ID | Porta | Codice |
 |---|---|---|---|
 | Spese di Casa | `tallynest-expenses` | 8395 | [tallynest/home-expenses](https://github.com/febio25/home-expenses) |
+| Casa Pannello | `tallynest-pannello` | 8396 | Repository privato |
 
 ## Aggiungere lo store a Umbrel
 
