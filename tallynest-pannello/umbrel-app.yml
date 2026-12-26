@@ -4,14 +4,14 @@ storage:
   dataRoot: data
 category: automation
 name: Casa Pannello
-version: "0.1.1"
+version: "0.1.2"
 tagline: Il cruscotto della cucina per un vecchio iPad
 icon: https://raw.githubusercontent.com/febio25/umbrel-app-store/main/tallynest-pannello/icon.png
 description: >-
   **Accesso:** l'app non ha un login e quello di Umbrel è disattivato, perché un iPad con iOS 9 non riesce ad aprirlo. Chi si collega alla rete di casa può leggere e modificare i dati. Non aprire la porta sul router e non usare Tailscale Funnel.
 
 
-  Compiti di oggi, settimana, lista della spesa, meteo, timer con suono e radio su un iPad appeso in cucina. Dal telefono si aggiunge la spesa e si gestisce tutto il resto.
+  Compiti di oggi, settimana, lista della spesa, ricette, meteo, timer con suono e radio su un iPad appeso in cucina. Dal telefono si aggiunge la spesa e si gestisce tutto il resto.
 
 
   - iPad: apri `http://` seguito dall'indirizzo IP dell'Umbrel, `:8396/pannello`
