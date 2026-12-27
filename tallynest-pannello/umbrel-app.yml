@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Pannello di Casa
-version: "0.1.9"
+version: "0.1.10"
 tagline: Il cruscotto della cucina per un vecchio iPad
 icon: https://raw.githubusercontent.com/febio25/umbrel-app-store/main/tallynest-pannello/icon.png
 description: >-
@@ -22,7 +22,7 @@ description: >-
 
 
   Il meteo arriva da Open-Meteo solo se scegli una città. La radio si collega alle emittenti solo quando la accendi.
-releaseNotes: "Pulsante Altro sul telefono per tutte le sezioni. Passaggio più rapido da una sezione all'altra. Carosello senza foto ripetute e senza bande nere. Meteo più grande in Oggi. Faccine e contrasti corretti nel tema notte. L'archivio cambia: prima di aggiornare scarica una copia dei dati."
+releaseNotes: "Pallini e stella per persona nella staffetta. Barra dell'iPad con i colori della pagina e foto fino in cima. Cambio di sezione senza animazione sui vecchi iPad. Procedimenti delle ricette più dettagliati. Pagina Misure in Gestione. L'archivio cambia: prima di aggiornare scarica una copia dei dati."
 
 developer: febio25
 website: https://github.com/febio25/umbrel-app-store
