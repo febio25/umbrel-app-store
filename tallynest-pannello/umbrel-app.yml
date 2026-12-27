@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Pannello di Casa
-version: "0.1.8"
+version: "0.1.9"
 tagline: Il cruscotto della cucina per un vecchio iPad
 icon: https://raw.githubusercontent.com/febio25/umbrel-app-store/main/tallynest-pannello/icon.png
 description: >-
@@ -16,13 +16,13 @@ description: >-
 
   - iPad: apri `http://` seguito dall'indirizzo IP dell'Umbrel, `:8396/pannello`
 
-  - Telefono: lo stesso indirizzo. In basso trovi Oggi, Spesa e Gestione
+  - Telefono: lo stesso indirizzo. In basso trovi Oggi, Settimana, Spesa e Altro, con le altre sezioni
 
   - Gestione: la rotellina in fondo al menu
 
 
   Il meteo arriva da Open-Meteo solo se scegli una città. La radio si collega alle emittenti solo quando la accendi.
-releaseNotes: "Schermo che si spegne e si riaccende agli orari scelti, con ora e meteo in grande. Tema giorno e notte. Album di foto dal telefono e carosello sull'iPad. Radio Capital più stabile, tre stazioni russe, Timer SOS a tutta pagina. L'archivio cambia: prima di aggiornare scarica una copia dei dati."
+releaseNotes: "Pulsante Altro sul telefono per tutte le sezioni. Passaggio più rapido da una sezione all'altra. Carosello senza foto ripetute e senza bande nere. Meteo più grande in Oggi. Faccine e contrasti corretti nel tema notte. L'archivio cambia: prima di aggiornare scarica una copia dei dati."
 
 developer: febio25
 website: https://github.com/febio25/umbrel-app-store

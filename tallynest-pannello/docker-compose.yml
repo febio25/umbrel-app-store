@@ -11,7 +11,7 @@ services:
 
   web:
     # Riga stampata dal lavoro "Pubblica immagine": versione e digest.
-    image: ghcr.io/febio25/casa-pannello:0.1.8@sha256:6cc64a3e87daa2c56d25e4538a9872fff2463d573075126dd028589ea8baf5e6
+    image: ghcr.io/febio25/casa-pannello:0.1.9@sha256:9a7055446645a523bae0a549dd3893594044a92b7d476655e3f804f3b292311a
     # umbrelOS crea la cartella dei dati per questo utente.
     user: "1000:1000"
     init: true
