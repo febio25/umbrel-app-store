@@ -1,0 +1,25 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: tallynest-prova_web_1
+      APP_PORT: 8080
+      # Prova con dati finti, senza login: chi è nella rete di casa o nella tailnet può aprirla.
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    # Riga stampata dal lavoro "Casa image": versione e digest.
+    image: ghcr.io/febio25/casa-prova:0.1.0@sha256:cbd9f67478d260581429057b52ad37e4974235679d9c589730937ab8866215c9
+    user: "1000:1000"
+    init: true
+    restart: on-failure
+    stop_grace_period: 15s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    volumes:
+      # Archivio SQLite (casa.db).
+      - ${APP_DATA_DIR}/data:/data
