@@ -1,0 +1,31 @@
+manifestVersion: 1
+id: tallynest-prova
+storage:
+  dataRoot: data
+category: finance
+name: Prova spese
+version: "0.1.0"
+tagline: Una schermata di prova per segnare una spesa, con dati finti
+icon: https://raw.githubusercontent.com/febio25/umbrel-app-store/main/tallynest-prova/icon.png
+description: >-
+  **Solo dati finti.** L'app non ha un login e quello di Umbrel è disattivato: chi è nella rete di casa o nella tailnet può leggere e modificare quello che c'è dentro.
+
+
+  È una prova di pochi giorni: una sola schermata per segnare una spesa o un'entrata, che misura quanto tempo ci vuole dal primo tocco al salvataggio. Finita la prova si può disinstallare.
+releaseNotes: ""
+
+developer: febio25
+website: https://github.com/febio25/umbrel-app-store
+dependencies: []
+repo: https://github.com/febio25/umbrel-app-store
+support: https://github.com/febio25/umbrel-app-store/issues
+
+port: 8397
+gallery: []
+path: ""
+
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: febio25
+submission: https://github.com/febio25/umbrel-app-store
