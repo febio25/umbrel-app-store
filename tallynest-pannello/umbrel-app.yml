@@ -4,7 +4,7 @@ storage:
   dataRoot: data
 category: automation
 name: Pannello di Casa
-version: "0.1.13"
+version: "0.1.14"
 tagline: Il cruscotto della cucina per un vecchio iPad
 icon: https://raw.githubusercontent.com/febio25/umbrel-app-store/main/tallynest-pannello/icon.png
 description: >-
@@ -22,7 +22,7 @@ description: >-
 
 
   Il meteo arriva da Open-Meteo solo se scegli una città. La radio si collega alle emittenti solo quando la accendi.
-releaseNotes: "Quarantaquattro adesivi per gli impegni. Staffetta diversa ogni giorno oppure a turni settimanali. Pagina Casa in ordine con regole e consigli, aperta dalla casetta in Oggi. Barra in alto più ordinata, prossimi impegni e simboli dei rifiuti più grandi. L’archivio si converte: la copia di sicurezza è automatica."
+releaseNotes: "Meteo disegnato su un paesaggio, in Oggi e nella pagina Meteo: le prossime otto ore stanno nel cielo, con sole, luna e colori che seguono l’ora. In Gestione scegli il paesaggio di ogni città o carichi il tuo panorama. L’archivio si converte: la copia di sicurezza è automatica."
 
 developer: febio25
 website: https://github.com/febio25/umbrel-app-store
